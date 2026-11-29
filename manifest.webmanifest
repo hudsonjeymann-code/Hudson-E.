@@ -1,0 +1,31 @@
+{
+  "name": "Project 52: Ironwall \u2014 Winter Rebuild",
+  "short_name": "Ironwall Winter",
+  "description": "November 29\u2013February 28 \u00b7 Recovery, attention, faith, strength, character and life.",
+  "id": "./",
+  "start_url": "./index.html#home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#010202",
+  "theme_color": "#0a1017",
+  "categories": [
+    "productivity",
+    "health",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

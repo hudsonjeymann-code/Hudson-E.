@@ -1,0 +1,9 @@
+{
+  "name": "ironwall-winter-rebuild",
+  "version": "66.8.0",
+  "private": true,
+  "description": "Ironwall Winter: 92-day recovery, life and character challenge.",
+  "scripts": {
+    "test": "node scripts/verify-repository.mjs && node scripts/verify-offline.mjs && node scripts/verify-release.mjs"
+  }
+}
